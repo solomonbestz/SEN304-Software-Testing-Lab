@@ -82,7 +82,7 @@ SEN304-Software-Testing-Lab
 Clone the repository.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/solomonbestz/SEN304-Software-Testing-Lab.git
 ```
 
 Move into the project directory.
